@@ -49,7 +49,7 @@ function politeInit(){
                 PANEL = { f1: 357, f2: 312, f3: 218 },
                 F2_Y = -68,
                 F3_Y = -161,
-                F3_X = 10,                 // end-frame copy sits 10px right of center (per guide)
+                F3_X = 0,                  // end-frame copy centered
                 TEXT_SCALE_F3 = 1.035,
                 // Slow scale of the photo (child, scales from its center). It keeps shrinking across all 3 frames and
                 // each frame's scale-down starts together with that frame's jump, so there is never a pause.

@@ -140,12 +140,12 @@ div,img,svg{
     color: #fff;
 }
 /* -------- Frame 1 / 2 / 3 copy (frame 1 positions) -------- */
-#text11{ top: 399px; }
-#text12{ top: 429px; }
-#text13{ top: 459px; }
-#text14{ top: 489px; }
-#text15{ top: 520px; }
-#text16{ top: 549px; }
+#text11{ top: 392px; }
+#text12{ top: 422px; }
+#text13{ top: 452px; }
+#text14{ top: 482px; }
+#text15{ top: 513px; }
+#text16{ top: 542px; }
 .textGroup span.bold{ font-weight: 700; }
 /* -------- Frame 3 end copy -------- */
 .lineMask{
@@ -154,8 +154,8 @@ div,img,svg{
     height: 40px;
     overflow: hidden;
 }
-#mask31{ top: 439px; left: 10px; }
-#mask32{ top: 477px; left: 10px; }
+#mask31{ top: 432px; left: 0px; }
+#mask32{ top: 470px; left: 0px; }
 #text31{ top: 0px; }
 #text32{ top: 0px; color: #00bae1; }
 /******************** FOOTER ********************/
