@@ -1,4 +1,16 @@
 {
+  "project-15": {
+    "type": "Project:",
+    "agency": "Hackensack Meridian Health",
+    "client": "Hackensack Meridian Health",
+    "title": "Blood Cancer Cellular Therapy - HTML5 Banners",
+    "description": "I worked directly with Hackensack Meridian Health on this campaign, handling concepting, storyboarding, design, development, and animation. Four messages across nine sizes, 34 HTML5 banners in all, each built to tell the story in a few seconds.",
+    "hasImages": false,
+    "hasBanners": true,
+    "hasVideo": false,
+    "thumbnail": "projects/project-15/project-thumbnail.jpg",
+    "link": "projects/project.html?project=project-15"
+  },
   "project-14": {
     "type": "Project:",    
     "agency": "CNDUIT",
