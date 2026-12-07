@@ -620,7 +620,7 @@ async function loadBannersFromFolder() {
   
   // Try to load from manifest first
   try {
-    const manifestResp = await fetch(bannersRoot + 'manifest.json');
+    const manifestResp = await fetch(bannersRoot + 'manifest.json?v=' + manifestCacheBuster);
     if (manifestResp.ok) {
       const manifest = await manifestResp.json();
       if (Array.isArray(manifest) && manifest.length > 0) {
