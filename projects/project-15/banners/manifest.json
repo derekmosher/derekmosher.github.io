@@ -21,18 +21,10 @@
     "size": "300x600",
     "width": 300,
     "height": 600,
-    "src": "300x600_rtb3/index.html"
-  },
-  {
-    "id": "banner-4",
-    "type": "banner",
-    "size": "300x600",
-    "width": 300,
-    "height": 600,
     "src": "300x600_rtb3_pic/index.html"
   },
   {
-    "id": "banner-5",
+    "id": "banner-4",
     "type": "banner",
     "size": "320x600",
     "width": 320,
@@ -40,7 +32,7 @@
     "src": "320x600_rtb1/index.html"
   },
   {
-    "id": "banner-6",
+    "id": "banner-5",
     "type": "banner",
     "size": "320x600",
     "width": 320,
@@ -48,15 +40,7 @@
     "src": "320x600_rtb2/index.html"
   },
   {
-    "id": "banner-7",
-    "type": "banner",
-    "size": "320x600",
-    "width": 320,
-    "height": 600,
-    "src": "320x600_rtb3/index.html"
-  },
-  {
-    "id": "banner-8",
+    "id": "banner-6",
     "type": "banner",
     "size": "320x600",
     "width": 320,
@@ -64,7 +48,7 @@
     "src": "320x600_rtb3_pic/index.html"
   },
   {
-    "id": "banner-9",
+    "id": "banner-7",
     "type": "banner",
     "size": "160x600",
     "width": 160,
@@ -72,7 +56,7 @@
     "src": "160x600_rtb1/index.html"
   },
   {
-    "id": "banner-10",
+    "id": "banner-8",
     "type": "banner",
     "size": "160x600",
     "width": 160,
@@ -80,15 +64,7 @@
     "src": "160x600_rtb2/index.html"
   },
   {
-    "id": "banner-11",
-    "type": "banner",
-    "size": "160x600",
-    "width": 160,
-    "height": 600,
-    "src": "160x600_rtb3/index.html"
-  },
-  {
-    "id": "banner-12",
+    "id": "banner-9",
     "type": "banner",
     "size": "160x600",
     "width": 160,
@@ -96,7 +72,7 @@
     "src": "160x600_rtb3_pic/index.html"
   },
   {
-    "id": "banner-13",
+    "id": "banner-10",
     "type": "banner",
     "size": "300x250",
     "width": 300,
@@ -104,7 +80,7 @@
     "src": "300x250_rtb1/index.html"
   },
   {
-    "id": "banner-14",
+    "id": "banner-11",
     "type": "banner",
     "size": "300x250",
     "width": 300,
@@ -112,15 +88,7 @@
     "src": "300x250_rtb2/index.html"
   },
   {
-    "id": "banner-15",
-    "type": "banner",
-    "size": "300x250",
-    "width": 300,
-    "height": 250,
-    "src": "300x250_rtb3/index.html"
-  },
-  {
-    "id": "banner-16",
+    "id": "banner-12",
     "type": "banner",
     "size": "300x250",
     "width": 300,
@@ -128,7 +96,7 @@
     "src": "300x250_rtb3_pic/index.html"
   },
   {
-    "id": "banner-17",
+    "id": "banner-13",
     "type": "banner",
     "size": "970x250",
     "width": 970,
@@ -136,7 +104,7 @@
     "src": "970x250_rtb1/index.html"
   },
   {
-    "id": "banner-18",
+    "id": "banner-14",
     "type": "banner",
     "size": "970x250",
     "width": 970,
@@ -144,15 +112,7 @@
     "src": "970x250_rtb2/index.html"
   },
   {
-    "id": "banner-19",
-    "type": "banner",
-    "size": "970x250",
-    "width": 970,
-    "height": 250,
-    "src": "970x250_rtb3/index.html"
-  },
-  {
-    "id": "banner-20",
+    "id": "banner-15",
     "type": "banner",
     "size": "970x250",
     "width": 970,
@@ -160,7 +120,7 @@
     "src": "970x250_rtb3_pic/index.html"
   },
   {
-    "id": "banner-21",
+    "id": "banner-16",
     "type": "banner",
     "size": "970x90",
     "width": 970,
@@ -168,7 +128,7 @@
     "src": "970x90_rtb1/index.html"
   },
   {
-    "id": "banner-22",
+    "id": "banner-17",
     "type": "banner",
     "size": "970x90",
     "width": 970,
@@ -176,15 +136,7 @@
     "src": "970x90_rtb2/index.html"
   },
   {
-    "id": "banner-23",
-    "type": "banner",
-    "size": "970x90",
-    "width": 970,
-    "height": 90,
-    "src": "970x90_rtb3/index.html"
-  },
-  {
-    "id": "banner-24",
+    "id": "banner-18",
     "type": "banner",
     "size": "970x90",
     "width": 970,
@@ -192,7 +144,7 @@
     "src": "970x90_rtb3_pic/index.html"
   },
   {
-    "id": "banner-25",
+    "id": "banner-19",
     "type": "banner",
     "size": "728x90",
     "width": 728,
@@ -200,7 +152,7 @@
     "src": "728x90_rtb1/index.html"
   },
   {
-    "id": "banner-26",
+    "id": "banner-20",
     "type": "banner",
     "size": "728x90",
     "width": 728,
@@ -208,15 +160,7 @@
     "src": "728x90_rtb2/index.html"
   },
   {
-    "id": "banner-27",
-    "type": "banner",
-    "size": "728x90",
-    "width": 728,
-    "height": 90,
-    "src": "728x90_rtb3/index.html"
-  },
-  {
-    "id": "banner-28",
+    "id": "banner-21",
     "type": "banner",
     "size": "728x90",
     "width": 728,
@@ -224,7 +168,7 @@
     "src": "728x90_rtb3_pic/index.html"
   },
   {
-    "id": "banner-29",
+    "id": "banner-22",
     "type": "banner",
     "size": "320x50",
     "width": 320,
@@ -232,7 +176,7 @@
     "src": "320x50_rtb1/index.html"
   },
   {
-    "id": "banner-30",
+    "id": "banner-23",
     "type": "banner",
     "size": "320x50",
     "width": 320,
@@ -240,15 +184,7 @@
     "src": "320x50_rtb2/index.html"
   },
   {
-    "id": "banner-31",
-    "type": "banner",
-    "size": "320x50",
-    "width": 320,
-    "height": 50,
-    "src": "320x50_rtb3/index.html"
-  },
-  {
-    "id": "banner-32",
+    "id": "banner-24",
     "type": "banner",
     "size": "300x50",
     "width": 300,
@@ -256,19 +192,11 @@
     "src": "300x50_rtb1/index.html"
   },
   {
-    "id": "banner-33",
+    "id": "banner-25",
     "type": "banner",
     "size": "300x50",
     "width": 300,
     "height": 50,
     "src": "300x50_rtb2/index.html"
-  },
-  {
-    "id": "banner-34",
-    "type": "banner",
-    "size": "300x50",
-    "width": 300,
-    "height": 50,
-    "src": "300x50_rtb3/index.html"
   }
 ]
