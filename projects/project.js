@@ -620,7 +620,7 @@ async function loadBannersFromFolder() {
   
   // Try to load from manifest first
   try {
-    const manifestResp = await fetch(bannersRoot + 'manifest.json');
+    const manifestResp = await fetch(bannersRoot + 'manifest.json?v=' + manifestCacheBuster);
     if (manifestResp.ok) {
       const manifest = await manifestResp.json();
       if (Array.isArray(manifest) && manifest.length > 0) {
@@ -686,6 +686,9 @@ async function loadBannersFromFolder() {
   container.style.flexWrap = 'wrap !important';
   container.style.alignItems = 'center !important';
 
+  // Group banners by size: each size gets its own row
+  const sizeRows = {};
+
   found.forEach(b => {
     // Prefer width/height from manifest if available, else parse from size string
     const w = (typeof b.width === 'number' && b.width > 0) ? b.width : (b.size ? Number((b.size.split('x')[0]) || 0) : 0);
@@ -707,6 +710,10 @@ async function loadBannersFromFolder() {
     iframe.src = b.path;
     iframe.width = w;
     iframe.height = h;
+    // Inline size so every banner size renders correctly, not only the sizes listed in project.css
+    iframe.style.setProperty('width', `${w}px`, 'important');
+    iframe.style.setProperty('height', `${h}px`, 'important');
+    iframe.style.setProperty('max-width', 'none', 'important');
     iframe.scrolling = 'no';
     iframe.style.display = 'block';
     iframe.style.lineHeight = '0';
@@ -780,7 +787,20 @@ async function loadBannersFromFolder() {
     }
 
     wrapper.appendChild(btn);
-    container.appendChild(wrapper);
+    const sizeKey = `${w}x${h}`;
+    let row = sizeRows[sizeKey];
+    if (!row) {
+      row = document.createElement('div');
+      row.className = 'banner-row';
+      row.style.display = 'flex';
+      row.style.flexWrap = 'wrap';
+      row.style.gap = '42px';
+      row.style.alignItems = 'flex-start';
+      row.style.marginBottom = '72px';
+      sizeRows[sizeKey] = row;
+      container.appendChild(row);
+    }
+    row.appendChild(wrapper);
   });
 
   return found.length;
