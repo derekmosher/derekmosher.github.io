@@ -796,6 +796,7 @@ async function loadBannersFromFolder() {
       row.style.flexWrap = 'wrap';
       row.style.gap = '42px';
       row.style.alignItems = 'flex-start';
+      row.style.marginBottom = '72px';
       sizeRows[sizeKey] = row;
       container.appendChild(row);
     }
