@@ -4,7 +4,7 @@
     "agency": "Hackensack Meridian Health",
     "client": "Hackensack Meridian Health",
     "title": "Ad Concepting, Designs, Animation",
-    "description": "I worked directly with Hackensack Meridian Health on concepting, storyboarding, design, development, and animation. I pitched plenty of fresh ideas, but the client chose to stay close to the look of their earlier campaign. So I put my energy into the craft: really sharp text, easy reading at every size, and smooth animation. Here are a few of the 34 banners I created.",
+    "description": "Concepting, storyboarding, design, development, and animation, working directly with the client. I pitched several fresh creative directions. The client chose to stay close to the look of their earlier campaign, so I put my energy into the craft: really sharp text, easy reading at every size, and smooth animation. Here are a few of the 34 banners I created.",
     "hasImages": false,
     "hasBanners": true,
     "hasVideo": false,
@@ -12,10 +12,10 @@
     "link": "projects/project.html?project=project-15"
   },
   "project-14": {
-    "type": "Project:",    
+    "type": "Project:",
     "agency": "CNDUIT",
     "client": "The Collective | Hustlers Ambition",
-    "title": "Motion Graphics",
+    "title": "Video Motion Graphics",
     "description": "Motion graphics for instore displays and social media sites like Instagram and TikTok. Such fun brands to work with!",
     "hasImages": false,
     "hasBanners": false,
@@ -24,11 +24,11 @@
     "link": "projects/project.html?project=project-14"
   },
   "project-01": {
-    "type": "Project:",    
+    "type": "Project:",
     "agency": "BlueAlly",
     "client": "Barracuda",
     "title": "Email Security Campaign",
-    "description": "Concepting, storyboarding, design, and animation for a B2B email security campaign. You give me fun copy like: phishing, spam, and malware. Then then ask how to bring it alive. Wow, this is nothing but FUN for me.",
+    "description": "Concepting, storyboarding, design, and animation for a B2B email security campaign. You give me fun copy like: phishing, spam, and malware, then ask how to bring it alive. Coming up with the visual story for that is nothing but FUN for me.",
     "hasImages": false,
     "hasBanners": true,
     "hasVideo": false,
@@ -36,36 +36,35 @@
     "link": "projects/project.html?project=project-01"
   },
   "project-02": {
-    "type": "Project:", 
+    "type": "Project:",
     "agency": "BlueAlly",
     "client": "Cisco",
     "title": "E-Rate Campaign",
-    "description": "Concepting, storyboarding, design, and animation. The client says, \"We want to use this type of stock vector art that we own, and it needs to tell a story that matches our copy.\" Problem is, most of it doesn't work. So, BAM I'm modifying and drawing most to the vector art on the fly. I'm not even sure they knew how much I had to do to pull this off. Regardless, I had a blast doing it.",
+    "description": "Concepting, storyboarding, design, and animation. The client said, \"We want to use this stock vector art that we own, and it needs to tell a story that matches our copy.\" Problem is, most of it didn't fit the story. So I worked out the story first, then modified and redrew most of the vector art on the fly to make it work. I'm not even sure they knew how much it took to pull this off. Regardless, I had a blast doing it.",
     "hasImages": true,
     "hasBanners": true,
     "hasVideo": false,
     "thumbnail": "projects/project-02/project-thumbnail.jpg",
     "link": "projects/project.html?project=project-02"
-    },
-    "project-13": {
-    "type": "Project:",      
+  },
+  "project-13": {
+    "type": "Project:",
     "agency": "Wynn Resorts",
     "client": "Wynn Resorts",
     "title": "HTML5 Banner Ads",
-    "description": "I did thousands of banners for Wynn Resorts. Most used spreadsheets to populate images and text. Text fields automatically resized themselves to accommodate various lengths.",
+    "description": "I did thousands of banners for Wynn Resorts. To keep up with that volume, I built a data-driven system: I created and maintained the spreadsheets that held the images and text, and set them up in Google Studio to populate the ads automatically. I also designed and programmed the text fields to automatically size themselves to the copy, so whether a headline was short or long, every version still looked designed, never crammed.",
     "hasImages": false,
     "hasBanners": true,
     "hasVideo": false,
     "thumbnail": "projects/project-13/project-thumbnail.jpg",
     "link": "projects/project.html?project=project-13"
-
   },
   "project-03": {
-    "type": "Project:",    
+    "type": "Project:",
     "agency": "WynnBet",
     "client": "Wynn Slots",
     "title": "Mobile app graphics",
-    "description": "Concepting and designing mobile game thumbnails. These were easily my favorite projects at WynnBet. While other designers put minimal effort into these, I obsessed with them. I quickly got all this work. And when I was not available, I often was asked to redo others' work.",
+    "description": "Concepting and designing mobile game thumbnails. These were easily my favorite projects at WynnBet. While others treated them as quick production work, I obsessed over the concept for each one. I quickly got all this work, and when I wasn't available, I was often asked to redo others' work.",
     "hasImages": true,
     "hasBanners": false,
     "hasVideo": false,
@@ -73,10 +72,10 @@
     "link": "projects/project.html?project=project-03"
   },
   "project-07": {
-    "type": "Project:",    
+    "type": "Project:",
     "agency": "Wynn Resorts",
     "client": "Awakening - Show at Wynn Las Vegas",
-    "title": "Awakening promotional video", 
+    "title": "Awakening promotional video",
     "description": "Using Premiere Pro and After Effects, I edited footage for this 30 second spot.",
     "hasImages": false,
     "hasBanners": false,
@@ -84,11 +83,11 @@
     "thumbnail": "projects/project-07/project-thumbnail.jpg",
     "link": "projects/project.html?project=project-07"
   },
-    "project-08": {
-    "type": "Project:",    
+  "project-08": {
+    "type": "Project:",
     "agency": "Wynn Resorts/WynnBet",
     "client": "Wynn Resorts",
-    "title": "Graphic Design", 
+    "title": "Graphic Design",
     "description": "I created 10s of thousands of graphics for a variety of projects for Wynn Resorts. This includes Wynn Las Vegas, Wynn Encore, Wynn Boston Harbor, WynnBet, Awakening at Wynn, and all the resort restaurants. I created website graphics, social media, banner ads, digital signage, outdoor billboards, and indoor animated stadium signage.",
     "hasImages": true,
     "hasBanners": false,
@@ -96,22 +95,20 @@
     "thumbnail": "projects/project-08/project-thumbnail.jpg",
     "link": "projects/project.html?project=project-08"
   },
-
   "project-04": {
-    "type": "Project:",    
+    "type": "Project:",
     "agency": "BlueAlly",
     "client": "BlueAlly",
     "title": "Xfinity Center - Stadium Billboard Video Ads",
-    "description": "When your client calls you unexpectedly at 9am and asks - Can you do a basketball stadium video? OH and... done by 3pm... and with no assets... and no final copy.",
+    "description": "When your client calls unexpectedly at 9am and asks: Can you do a basketball stadium video? Oh, and... done by 3pm... with no assets... and no final copy. So I came up with the concept, designed it, and animated it the same day.",
     "hasImages": true,
     "hasBanners": false,
     "hasVideo": true,
     "thumbnail": "projects/project-04/project-thumbnail.jpg",
     "link": "projects/project.html?project=project-04"
-
   },
-    "project-09": {
-    "type": "Project:",    
+  "project-09": {
+    "type": "Project:",
     "agency": "Deutsch",
     "client": "Real California Milk",
     "title": "Website Animation Headers, banners, and full website.",
@@ -123,7 +120,7 @@
     "link": "projects/project.html?project=project-09"
   },
   "project-11": {
-    "type": "Project:",      
+    "type": "Project:",
     "agency": "TBWA Chiat Day & Deutsch",
     "client": "PlayStation",
     "title": "Banner ads and social media.",
@@ -133,10 +130,9 @@
     "hasVideo": true,
     "thumbnail": "projects/project-11/project-thumbnail.jpg",
     "link": "projects/project.html?project=project-11"
-
   },
-    "project-10": {
-    "type": "Project:",      
+  "project-10": {
+    "type": "Project:",
     "agency": "InSync PLUS",
     "client": "DreamWorks",
     "title": "Banner ads and social media.",
@@ -147,8 +143,8 @@
     "thumbnail": "projects/project-10/project-thumbnail.jpg",
     "link": "projects/project.html?project=project-10"
   },
-    "project-05": {
-    "type": "Project:",    
+  "project-05": {
+    "type": "Project:",
     "agency": "The Refinery Creative",
     "client": "NBC",
     "title": "Constantine - Social Media",
@@ -158,12 +154,12 @@
     "hasVideo": false,
     "thumbnail": "projects/project-05/project-thumbnail.jpg",
     "link": "projects/project.html?project=project-05"
-   },
-    "project-06": {
-    "type": "Project:",    
+  },
+  "project-06": {
+    "type": "Project:",
     "agency": "Self",
     "client": "Self",
-    "title": "The Creepy Little TV Guy - illustrated book", 
+    "title": "The Creepy Little TV Guy - illustrated book",
     "description": "As a kid I loved to draw. Later I even had a comic strip for a few years in a local newspaper. This was a true passion project to write and illustrate my own children's book. Self Published on Amazon.",
     "descriptionLink": "https://amzn.to/3OiTne3",
     "descriptionLinkText": "Self Published on Amazon",
@@ -172,17 +168,17 @@
     "hasVideo": false,
     "thumbnail": "projects/project-06/project-thumbnail.jpg",
     "link": "projects/project.html?project=project-06"
-    },
-    "project-12": {
-    "type": "Project:",      
+  },
+  "project-12": {
+    "type": "Project:",
     "agency": "Self",
     "client": "YouTube",
     "title": "3.9 million views - My YouTube Channel",
-    "description": "I started a YouTube channel and got 3.9 million views! I did animantions, reviews, how to's and such. I wrote scripts, shot video, set up lighting. I worked with Photoshop, After Effects, Premiere Pro. Here are a few fun examples:",
+    "description": "I started a YouTube channel and got 3.9 million views! Animations, reviews, how-to's and more. I ran every part of it myself: wrote the scripts, shot the video, set up the lighting, edited, and animated, in Photoshop, After Effects, and Premiere Pro. Here are a few fun examples:",
     "hasImages": false,
     "hasBanners": false,
     "hasVideo": true,
     "thumbnail": "projects/project-12/project-thumbnail.jpg",
     "link": "projects/project.html?project=project-12"
-    }
+  }
 }
