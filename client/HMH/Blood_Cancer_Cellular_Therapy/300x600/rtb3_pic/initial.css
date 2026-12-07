@@ -68,7 +68,7 @@ div,img,svg{
 #bg_blue {
     top: 0px;
     width: 300px;
-    height: 600px;
+    height: 611.41px;       /* image is blue only to 526px of 600; stretched so the blue reaches the footer at 536px */
 }
 /******************** PHOTO + CAPTION ********************/
 #photoWrap {
@@ -140,12 +140,12 @@ div,img,svg{
     color: #fff;
 }
 /* -------- Frame 1 / 2 / 3 copy (frame 1 positions) -------- */
-#text11{ top: 392px; }
-#text12{ top: 422px; }
-#text13{ top: 452px; }
-#text14{ top: 482px; }
-#text15{ top: 513px; }
-#text16{ top: 542px; }
+#text11{ top: 397px; }
+#text12{ top: 427px; }
+#text13{ top: 457px; }
+#text14{ top: 487px; }
+#text15{ top: 518px; }
+#text16{ top: 547px; }
 .textGroup span.bold{ font-weight: 700; }
 /* -------- Frame 3 end copy -------- */
 .lineMask{
@@ -154,8 +154,8 @@ div,img,svg{
     height: 40px;
     overflow: hidden;
 }
-#mask31{ top: 432px; left: 0px; }
-#mask32{ top: 470px; left: 0px; }
+#mask31{ top: 437px; left: 0px; }
+#mask32{ top: 475px; left: 0px; }
 #text31{ top: 0px; }
 #text32{ top: 0px; color: #00bae1; }
 /******************** FOOTER ********************/
@@ -166,14 +166,14 @@ div,img,svg{
     background-color: #fff;
 }
 #logo_hmh{
-    top: 21px;
+    top: 18px;
     left: 8px;
     width: 174px;
     height: auto;
 }
 /******************** CTA ********************/
 #cta{
-    top: 22px;
+    top: 19px;
     left: 198px;
     width: 90px;
     height: 25px;
